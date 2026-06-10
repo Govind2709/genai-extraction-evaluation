@@ -1,0 +1,52 @@
+{
+  "n_rows": 85,
+  "validity": {
+    "valid_json_rate": 1.0,
+    "schema_valid_rate": 1.0,
+    "missing_value_issue_count": 1
+  },
+  "field_accuracy": {
+    "person": {
+      "exact": 0.741,
+      "lenient": 0.776
+    },
+    "date": {
+      "exact": 0.588,
+      "lenient": 0.953
+    },
+    "action": {
+      "exact": 0.659,
+      "lenient": 0.812
+    }
+  },
+  "aggregate": {
+    "exact_triple_accuracy": 0.318,
+    "lenient_triple_accuracy": 0.718,
+    "mean_weighted_score": 0.826
+  },
+  "failure_type_counts": {
+    "format_variance": 34,
+    "none": 27,
+    "wrong_person": 16,
+    "wrong_date": 3,
+    "multi_actor": 3,
+    "wrong_action": 2
+  },
+  "confidence_calibration": {
+    "0.8": {
+      "n": 8,
+      "accuracy_lenient": 0.25,
+      "mean_confidence": 0.8
+    },
+    "0.9": {
+      "n": 38,
+      "accuracy_lenient": 0.711,
+      "mean_confidence": 0.9
+    },
+    "1.0": {
+      "n": 39,
+      "accuracy_lenient": 0.821,
+      "mean_confidence": 1.0
+    }
+  }
+}

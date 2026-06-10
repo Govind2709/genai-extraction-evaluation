@@ -1,0 +1,86 @@
+text,expected_person,expected_date,expected_action
+Sarah will send the final report on 12 June.,Sarah,12-Jun,send the final report
+James booked the meeting for 3pm on Friday.,James,3pm on Friday,booked the meeting
+Priya will update the risk log by 5 May.,Priya,05-May,update the risk log
+Tom needs to share the prototype link tomorrow.,Tom,tomorrow,share the prototype link
+Aisha will review the data dictionary on Monday morning.,Aisha,Monday morning,review the data dictionary
+Ben will prepare the client slides by 18 July.,Ben,18-Jul,prepare the client slides
+Lucy agreed to confirm the SME feedback next week.,Lucy,next week,confirm the SME feedback
+Adam will add the new assumptions to the statement of work by Wednesday.,Adam,Wednesday,add the new assumptions to the statement of work
+Maya will clean the survey data before the workshop.,Maya,before the workshop,clean the survey data
+Oliver will circulate the meeting notes after lunch.,Oliver,after lunch,circulate the meeting notes
+Nina will validate the model outputs by 10am tomorrow.,Nina,10am tomorrow,validate the model outputs
+Chris will upload the anonymised dataset on 21 August.,Chris,21-Aug,upload the anonymised dataset
+Emma will create the evaluation summary by the end of the day.,Emma,end of the day,create the evaluation summary
+Daniel will test the RAG pipeline on Thursday.,Daniel,Thursday,test the RAG pipeline
+Grace will check the prompt examples before Friday.,Grace,before Friday,check the prompt examples
+Hannah will schedule the stakeholder interview for 2pm next Tuesday.,Hannah,2pm next Tuesday,schedule the stakeholder interview
+Leo will document the API setup steps this afternoon.,Leo,this afternoon,document the API setup steps
+Fatima will review the hallucination examples by 30 September.,Fatima,30-Sep,review the hallucination examples
+Ivan will update the chunking strategy after the stand-up.,Ivan,after the stand-up,update the chunking strategy
+Katie will send the weekly client update by noon.,Katie,noon,send the weekly client update
+No owner has been assigned to the data access task yet.,null,null,data access task unassigned
+The backlog review is planned for next Wednesday.,null,next Wednesday,backlog review planned
+Ravi will compare Groq and Gemini outputs on 14 June.,Ravi,14-Jun,compare Groq and Gemini outputs
+Sophie will prepare the mock mode documentation before the interview task launches.,Sophie,before the interview task launches,prepare the mock mode documentation
+Mark will refactor the evaluation script during sprint 2.,Mark,sprint 2,refactor the evaluation script
+Maria asked James to send the revised dashboard by Tuesday. Daniel was copied into the thread for awareness.,James,Tuesday,send the revised dashboard
+"We initially suggested Thursday morning, but the client confirmed that Friday at 14:00 works best for the review session.",Client,Friday at 14:00,review session
+"Emailing to finalise meeting with Maria on Friday, cc'd in Daniel for visibility. We would prefer to stick to lunch time, but 14:00 would work too.",Maria,Friday at 14:00,finalise meeting
+"During the weekly steering committee meeting, Sarah discussed several ongoing concerns around data quality and stakeholder alignment. James raised a separate issue regarding delayed access requests from the infrastructure team. Before the meeting closed, Sarah confirmed that she would deliver the updated KPI report by 18 July.",Sarah,18-Jul,deliver the updated KPI report
+Tom or Priya should probably follow up with the vendor sometime next week regarding the API outage.,Tom or Priya,next week,follow up with the vendor regarding the API outage
+The migration work has now been completed successfully.,,,migration work completed
+Rachel prepared the presentation deck yesterday and will send the final version to the client on Monday morning after leadership review.,Rachel,Monday morning,send the final version to the client
+"Following the governance review, Ahmed agreed to provide the revised risk assessment document before the end of the month so the steering committee can approve the rollout.",Ahmed,before the end of the month,provide the revised risk assessment document
+The session planned for Tuesday has been cancelled. Emily will instead arrange a replacement workshop next Thursday.,Emily,next Thursday,arrange a replacement workshop
+Could someone remind Alex that the financial reconciliation needs to be completed before Friday?,Alex,before Friday,complete the financial reconciliation
+"Priya mentioned that Daniel may be able to support the onboarding process, but Chloe will lead the client walkthrough next Wednesday.",Chloe,next Wednesday,lead the client walkthrough
+"After several delays, Michael confirmed during today's stand-up that he would submit the final testing evidence by 5pm tomorrow.",Michael,5pm tomorrow,submit the final testing evidence
+Lucy reviewed the original proposal with the client on Monday. The updated version should now be sent to procurement by Connor before Thursday afternoon.,Connor,Thursday afternoon,send the updated version to procurement
+James and Oliver discussed options for the migration approach. Oliver agreed to draft a recommendation paper for leadership by the end of next week.,Oliver,the end of next week,draft a recommendation paper for leadership
+"Please ignore the earlier request for the dashboard screenshots. Instead, Megan will provide the revised monthly reporting pack by Tuesday morning.",Megan,Tuesday morning,provide the revised monthly reporting pack
+"The architecture review covered security concerns, access management, and deployment timelines. Rebecca will schedule a follow-up review session for early August.",Rebecca,early August,schedule a follow-up review session
+"Although Daniel originally planned to run the workshop, Sophie will now facilitate the client training session on 3 September.",Sophie,03-Sep,facilitate the client training session
+Ben shared concerns around incomplete source data during the steering committee meeting. He will escalate the issue to governance next Monday.,Ben,next Monday,escalate the issue to governance
+Claire mentioned several possible delivery windows including Wednesday morning and Thursday afternoon. The team finally agreed on Thursday afternoon for the rollout.,The team,Thursday afternoon,rollout
+"Raj reviewed the supplier contract and highlighted several risks. Before leaving the meeting, he committed to sending an updated version to legal by Friday.",Raj,Friday,send an updated version to legal
+"Emma was unavailable for the first workshop, but she will attend the client checkpoint on 12 June alongside Natalie.",Emma,12-Jun,attend the client checkpoint
+The backlog refinement session identified multiple issues with data quality and missing metadata. Andrew will coordinate remediation activities over the next two weeks.,Andrew,the next two weeks,coordinate remediation activities
+Please note that the Friday deployment has been postponed. Kevin will confirm a revised deployment schedule early next week.,Kevin,early next week,confirm a revised deployment schedule
+Isabella reviewed the outputs from the pilot model and suggested several changes to improve consistency. She plans to share revised prompts by tomorrow morning.,Isabella,tomorrow morning,share revised prompts
+"Following yesterday's outage, support teams discussed whether Priya or Marcus should contact the vendor. Priya eventually agreed to handle communications before close of business.",Priya,before close of business,handle communications with the vendor
+Oliver prepared draft recommendations for the board last week. Final approval is expected during the governance review on 21 August.,,21-Aug,governance review
+"The team debated several options for the reporting cadence. Ultimately, Sarah agreed to produce weekly status updates every Friday.",Sarah,every Friday,produce weekly status updates
+"While the original scope focused on migration support, Daniel has now also been asked to coordinate user training sessions starting next month.",Daniel,next month,coordinate user training sessions
+"The audit findings were discussed at length during the risk meeting. Before closing the session, Karen committed to providing a remediation plan by the end of the quarter.",Karen,the end of the quarter,provide a remediation plan
+"Chris was initially responsible for organising the steering committee, however this responsibility has now moved to Anita who will arrange the next session for 10 July.",Anita,10-Jul,arrange the next steering committee session
+"After reviewing the stakeholder feedback, Hannah suggested delaying the rollout until September. The team agreed that Hannah would communicate the updated timeline to the client tomorrow.",Hannah,tomorrow,communicate the updated timeline to the client
+Several attendees raised concerns about model hallucinations during the AI governance session. Marcus agreed to prepare a short risk summary for leadership by Wednesday.,Marcus,Wednesday,prepare a short risk summary for leadership
+The original invoice was rejected due to missing purchase order details. Finance confirmed that Lucy will resubmit the corrected invoice by Monday afternoon.,Lucy,Monday afternoon,resubmit the corrected invoice
+James raised concerns about the reporting process during the steering committee meeting. The data engineering team will provide an updated remediation plan by Friday.,Data engineering team,Friday,provide an updated remediation plan
+Sarah reviewed the onboarding materials with the client. The client requested an updated training guide by next Wednesday.,Client,next Wednesday,provide an updated training guide
+Priya discussed the API outage with Tom and Marcus. Marcus agreed to contact the vendor before close of business.,Marcus,before close of business,contact the vendor
+Daniel attended the governance review alongside Emma. The governance team will publish the final decision on Monday.,Governance team,Monday,publish the final decision
+The client met with Rachel to discuss rollout planning. The client will confirm the preferred deployment window by Thursday afternoon.,Client,Thursday afternoon,confirm the preferred deployment window
+Oliver presented the draft recommendations to leadership. Leadership requested a revised version by next Friday.,Leadership,next Friday,provide a revised version
+James and Sophie reviewed the migration plan. The infrastructure team will complete the environment build by 15 July.,Infrastructure team,15-Jul,complete the environment build
+Lucy discussed testing progress with Ben. The QA team will provide an updated defect summary tomorrow morning.,QA team,tomorrow morning,provide an updated defect summary
+The steering committee reviewed the project risks with Sarah. The committee requested a revised risk register by Monday morning.,Steering committee,Monday morning,provide a revised risk register
+Maria walked the client through the prototype. The client will share consolidated feedback by next Tuesday.,Client,next Tuesday,share consolidated feedback
+"Daniel suggested delaying the rollout. Following discussion, the client agreed to communicate the revised timeline by Friday.",Client,Friday,communicate the revised timeline
+Tom reviewed the latest metrics with Chloe. The analytics team will produce an updated dashboard by Wednesday.,Analytics team,Wednesday,produce an updated dashboard
+Emma and Natalie attended the checkpoint meeting. The client requested an additional workshop for early September.,Client,early September,arrange an additional workshop
+James spoke with the vendor regarding outstanding issues. The vendor committed to providing an update by 5pm tomorrow.,Vendor,5pm tomorrow,provide an update
+Sarah reviewed the proposed changes with the architecture team. The architecture team will document the agreed approach by Monday.,Architecture team,Monday,document the agreed approach
+The client raised concerns regarding reporting delays. Rebecca agreed to investigate the issue and provide findings next week.,Rebecca,next week,provide findings
+Marcus discussed the outage with Priya. Support teams will complete a root cause analysis before Friday.,Support teams,before Friday,complete a root cause analysis
+The steering committee reviewed several deployment options. The delivery team will recommend a preferred option by the end of the month.,Delivery team,end of the month,recommend a preferred option
+Ben and Oliver reviewed the proposal with the client. The client will provide formal approval by Tuesday afternoon.,Client,Tuesday afternoon,provide formal approval
+The governance team discussed several compliance concerns with Ahmed. Ahmed will prepare a summary paper by Wednesday morning.,Ahmed,Wednesday morning,prepare a summary paper
+James suggested updating the reporting process. Sarah agreed to prepare the revised proposal by Friday.,Sarah,Friday,prepare the revised proposal
+"Daniel originally planned to present the findings at 9 am. Following the steering committee discussion, Rebecca will step in.",Rebecca,9:00 AM,present the findings
+Maria asked James to send the revised prompts by Friday. Daniel was copied into the email chain.,james,Friday,Send Revised Prompts
+Sarah requested that Tom update the risk register by Monday.,Tom,Monday,Update risk register
+Priya escalated the issue to Marcus. Marcus agreed to contact the supplier before close of business.,Marcus,before close of business,contact the supplier
+Rebecca hosted the review meeting with James and Daniel. Daniel will provide the final recommendation next week.,Daniel,next week,provide the final recommendation
+Sarah will review the proposal tomorrow. James will submit the final version on Friday.,James,Friday,submit the final version

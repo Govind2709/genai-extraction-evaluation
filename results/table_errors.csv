@@ -1,0 +1,25 @@
+row,failure_type,field,expected,got,conf
+9,wrong_date,date,before the workshop,nan,1.0
+10,wrong_date,date,after lunch,nan,1.0
+21,wrong_action,action,data access task unassigned,assign an owner to the data access task,1.0
+24,wrong_date,date,before the interview task launches,nan,1.0
+44,wrong_person,person,The team,Claire,0.8
+51,wrong_person,person,nan,Oliver,0.9
+59,wrong_person,person,Data engineering team,James,0.9
+60,wrong_person,person,Client,Sarah,0.9
+62,wrong_person,person,Governance team,Daniel,0.8
+63,wrong_person,person,Client,Rachel,0.9
+64,wrong_person,person,Leadership,Oliver,1.0
+65,multi_actor,person,Infrastructure team,James and Sophie,0.8
+66,wrong_person,person,QA team,Lucy,0.9
+67,wrong_person,person,Steering committee,Sarah,1.0
+68,wrong_person,person,Client,Maria,1.0
+69,wrong_person,person,Client,Daniel,0.9
+70,wrong_person,person,Analytics team,Tom,0.8
+71,multi_actor,person,Client,Emma and Natalie,0.8
+72,wrong_person,person,Vendor,James,0.9
+73,wrong_person,person,Architecture team,Sarah,0.9
+75,wrong_person,person,Support teams,Marcus,0.9
+77,multi_actor,person,Client,Ben and Oliver,0.9
+80,wrong_action,action,present the findings,step in,0.8
+85,wrong_person,person,James,Sarah,0.9

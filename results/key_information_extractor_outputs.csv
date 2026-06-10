@@ -1,0 +1,596 @@
+text,expected_person,expected_date,expected_action,raw_llm_output,parsed_output,valid_json,person,date,action
+Sarah will send the final report on 12 June.,Sarah,12-Jun,send the final report,"{
+  ""person"": ""Sarah"",
+  ""date"": ""12 June"",
+  ""action"": ""send the final report"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Sarah as the person responsible for sending the report, and the date is also explicitly mentioned as 12 June.""
+}","{""person"": ""Sarah"", ""date"": ""12 June"", ""action"": ""send the final report"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Sarah as the person responsible for sending the report, and the date is also explicitly mentioned as 12 June.""}",True,Sarah,12 June,send the final report
+James booked the meeting for 3pm on Friday.,James,3pm on Friday,booked the meeting,"{
+  ""person"": ""James"",
+  ""date"": ""Friday, 3pm"",
+  ""action"": ""booked the meeting"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions James as the person responsible for booking the meeting, and the date and time are also clearly stated.""
+}","{""person"": ""James"", ""date"": ""Friday, 3pm"", ""action"": ""booked the meeting"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions James as the person responsible for booking the meeting, and the date and time are also clearly stated.""}",True,James,"Friday, 3pm",booked the meeting
+Priya will update the risk log by 5 May.,Priya,05-May,update the risk log,"{
+  ""person"": ""Priya"",
+  ""date"": ""by 5 May"",
+  ""action"": ""update the risk log"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Priya as the person responsible for the action, and the date 'by 5 May' is directly linked to the action of updating the risk log.""
+}","{""person"": ""Priya"", ""date"": ""by 5 May"", ""action"": ""update the risk log"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Priya as the person responsible for the action, and the date 'by 5 May' is directly linked to the action of updating the risk log.""}",True,Priya,by 5 May,update the risk log
+Tom needs to share the prototype link tomorrow.,Tom,tomorrow,share the prototype link,"{
+  ""person"": ""Tom"",
+  ""date"": ""tomorrow"",
+  ""action"": ""share the prototype link"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Tom as the person responsible for the action, and 'tomorrow' is the date directly linked to the action.""
+}","{""person"": ""Tom"", ""date"": ""tomorrow"", ""action"": ""share the prototype link"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Tom as the person responsible for the action, and 'tomorrow' is the date directly linked to the action.""}",True,Tom,tomorrow,share the prototype link
+Aisha will review the data dictionary on Monday morning.,Aisha,Monday morning,review the data dictionary,"{
+  ""person"": ""Aisha"",
+  ""date"": ""Monday morning"",
+  ""action"": ""review the data dictionary"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Aisha as the person responsible for the action, and Monday morning as the date associated with the action.""
+}","{""person"": ""Aisha"", ""date"": ""Monday morning"", ""action"": ""review the data dictionary"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Aisha as the person responsible for the action, and Monday morning as the date associated with the action.""}",True,Aisha,Monday morning,review the data dictionary
+Ben will prepare the client slides by 18 July.,Ben,18-Jul,prepare the client slides,"{
+  ""person"": ""Ben"",
+  ""date"": ""18 July"",
+  ""action"": ""prepare the client slides"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Ben as the person responsible for the action, and 18 July is the specific deadline for the task.""
+}","{""person"": ""Ben"", ""date"": ""18 July"", ""action"": ""prepare the client slides"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Ben as the person responsible for the action, and 18 July is the specific deadline for the task.""}",True,Ben,18 July,prepare the client slides
+Lucy agreed to confirm the SME feedback next week.,Lucy,next week,confirm the SME feedback,"{
+  ""person"": ""Lucy"",
+  ""date"": ""next week"",
+  ""action"": ""confirm the SME feedback"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Lucy as the person responsible for the action, and 'next week' is the most directly linked date to the action.""
+}","{""person"": ""Lucy"", ""date"": ""next week"", ""action"": ""confirm the SME feedback"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Lucy as the person responsible for the action, and 'next week' is the most directly linked date to the action.""}",True,Lucy,next week,confirm the SME feedback
+Adam will add the new assumptions to the statement of work by Wednesday.,Adam,Wednesday,add the new assumptions to the statement of work,"{
+  ""person"": ""Adam"",
+  ""date"": ""Wednesday"",
+  ""action"": ""add the new assumptions to the statement of work"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Adam as the person responsible for the action, and Wednesday as the deadline for the action.""
+}","{""person"": ""Adam"", ""date"": ""Wednesday"", ""action"": ""add the new assumptions to the statement of work"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Adam as the person responsible for the action, and Wednesday as the deadline for the action.""}",True,Adam,Wednesday,add the new assumptions to the statement of work
+Maya will clean the survey data before the workshop.,Maya,before the workshop,clean the survey data,"{
+  ""person"": ""Maya"",
+  ""date"": null,
+  ""action"": ""clean the survey data"",
+  ""confidence"": 1,
+  ""rationale"": ""The text directly mentions Maya as the person responsible for the action, and there is no mention of a specific date.""
+}","{""person"": ""Maya"", ""date"": null, ""action"": ""clean the survey data"", ""confidence"": 1, ""rationale"": ""The text directly mentions Maya as the person responsible for the action, and there is no mention of a specific date.""}",True,Maya,,clean the survey data
+Oliver will circulate the meeting notes after lunch.,Oliver,after lunch,circulate the meeting notes,"{
+  ""person"": ""Oliver"",
+  ""date"": ""null"",
+  ""action"": ""circulate the meeting notes"",
+  ""confidence"": 1,
+  ""rationale"": ""The text directly mentions Oliver as the person responsible for the action, and there is no mention of a specific date.""
+}","{""person"": ""Oliver"", ""date"": ""null"", ""action"": ""circulate the meeting notes"", ""confidence"": 1, ""rationale"": ""The text directly mentions Oliver as the person responsible for the action, and there is no mention of a specific date.""}",True,Oliver,null,circulate the meeting notes
+Nina will validate the model outputs by 10am tomorrow.,Nina,10am tomorrow,validate the model outputs,"{
+  ""person"": ""Nina"",
+  ""date"": ""tomorrow 10am"",
+  ""action"": ""validate the model outputs"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Nina as the person responsible for the action, and the date and time are clearly stated as tomorrow 10am.""
+}","{""person"": ""Nina"", ""date"": ""tomorrow 10am"", ""action"": ""validate the model outputs"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Nina as the person responsible for the action, and the date and time are clearly stated as tomorrow 10am.""}",True,Nina,tomorrow 10am,validate the model outputs
+Chris will upload the anonymised dataset on 21 August.,Chris,21-Aug,upload the anonymised dataset,"{
+  ""person"": ""Chris"",
+  ""date"": ""21 August"",
+  ""action"": ""upload the anonymised dataset"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Chris as the person responsible for the action, and the date is also explicitly mentioned as 21 August.""
+}","{""person"": ""Chris"", ""date"": ""21 August"", ""action"": ""upload the anonymised dataset"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Chris as the person responsible for the action, and the date is also explicitly mentioned as 21 August.""}",True,Chris,21 August,upload the anonymised dataset
+Emma will create the evaluation summary by the end of the day.,Emma,end of the day,create the evaluation summary,"{
+  ""person"": ""Emma"",
+  ""date"": ""by the end of the day"",
+  ""action"": ""create the evaluation summary"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Emma as the person responsible for the action, and the date is also explicitly stated as 'by the end of the day'.""
+}","{""person"": ""Emma"", ""date"": ""by the end of the day"", ""action"": ""create the evaluation summary"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Emma as the person responsible for the action, and the date is also explicitly stated as 'by the end of the day'.""}",True,Emma,by the end of the day,create the evaluation summary
+Daniel will test the RAG pipeline on Thursday.,Daniel,Thursday,test the RAG pipeline,"{
+  ""person"": ""Daniel"",
+  ""date"": ""Thursday"",
+  ""action"": ""test the RAG pipeline"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Daniel as the person responsible for the action, and Thursday as the date for the action.""
+}","{""person"": ""Daniel"", ""date"": ""Thursday"", ""action"": ""test the RAG pipeline"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Daniel as the person responsible for the action, and Thursday as the date for the action.""}",True,Daniel,Thursday,test the RAG pipeline
+Grace will check the prompt examples before Friday.,Grace,before Friday,check the prompt examples,"{
+  ""person"": ""Grace"",
+  ""date"": ""Friday"",
+  ""action"": ""check the prompt examples"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Grace as the person responsible for the action, and Friday as the deadline for the action.""
+}","{""person"": ""Grace"", ""date"": ""Friday"", ""action"": ""check the prompt examples"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Grace as the person responsible for the action, and Friday as the deadline for the action.""}",True,Grace,Friday,check the prompt examples
+Hannah will schedule the stakeholder interview for 2pm next Tuesday.,Hannah,2pm next Tuesday,schedule the stakeholder interview,"{
+  ""person"": ""Hannah"",
+  ""date"": ""next Tuesday, 2pm"",
+  ""action"": ""schedule the stakeholder interview"",
+  ""confidence"": 1,
+  ""rationale"": ""Hannah is directly mentioned as the one performing the action of scheduling the interview.""
+}","{""person"": ""Hannah"", ""date"": ""next Tuesday, 2pm"", ""action"": ""schedule the stakeholder interview"", ""confidence"": 1, ""rationale"": ""Hannah is directly mentioned as the one performing the action of scheduling the interview.""}",True,Hannah,"next Tuesday, 2pm",schedule the stakeholder interview
+Leo will document the API setup steps this afternoon.,Leo,this afternoon,document the API setup steps,"{
+  ""person"": ""Leo"",
+  ""date"": ""this afternoon"",
+  ""action"": ""document the API setup steps"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Leo as the person responsible for the action, and the date is clearly stated as 'this afternoon'.""
+}","{""person"": ""Leo"", ""date"": ""this afternoon"", ""action"": ""document the API setup steps"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Leo as the person responsible for the action, and the date is clearly stated as 'this afternoon'.""}",True,Leo,this afternoon,document the API setup steps
+Fatima will review the hallucination examples by 30 September.,Fatima,30-Sep,review the hallucination examples,"{
+  ""person"": ""Fatima"",
+  ""date"": ""by 30 September"",
+  ""action"": ""review the hallucination examples"",
+  ""confidence"": ""1"",
+  ""rationale"": ""The text explicitly mentions Fatima as the person responsible for the action, and the date is also explicitly mentioned as 30 September.""
+}","{""person"": ""Fatima"", ""date"": ""by 30 September"", ""action"": ""review the hallucination examples"", ""confidence"": ""1"", ""rationale"": ""The text explicitly mentions Fatima as the person responsible for the action, and the date is also explicitly mentioned as 30 September.""}",True,Fatima,by 30 September,review the hallucination examples
+Ivan will update the chunking strategy after the stand-up.,Ivan,after the stand-up,update the chunking strategy,"{
+  ""person"": ""Ivan"",
+  ""date"": ""after the stand-up"",
+  ""action"": ""update the chunking strategy"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Ivan as the person responsible for the action, and the date is also explicitly mentioned as 'after the stand-up'. The action is clearly stated as 'update the chunking strategy'.""
+}","{""person"": ""Ivan"", ""date"": ""after the stand-up"", ""action"": ""update the chunking strategy"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Ivan as the person responsible for the action, and the date is also explicitly mentioned as 'after the stand-up'. The action is clearly stated as 'update the chunking strategy'.""}",True,Ivan,after the stand-up,update the chunking strategy
+Katie will send the weekly client update by noon.,Katie,noon,send the weekly client update,"{
+  ""person"": ""Katie"",
+  ""date"": ""noon"",
+  ""action"": ""send the weekly client update"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Katie as the person responsible for the action, and the date is clearly stated as 'noon', which is a specific time. The action is also directly stated as 'send the weekly client update'.""
+}","{""person"": ""Katie"", ""date"": ""noon"", ""action"": ""send the weekly client update"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Katie as the person responsible for the action, and the date is clearly stated as 'noon', which is a specific time. The action is also directly stated as 'send the weekly client update'.""}",True,Katie,noon,send the weekly client update
+No owner has been assigned to the data access task yet.,,,data access task unassigned,"{
+  ""person"": null,
+  ""date"": null,
+  ""action"": ""assign an owner to the data access task"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly states the task that needs to be done, which is assigning an owner to the data access task.""
+}","{""person"": null, ""date"": null, ""action"": ""assign an owner to the data access task"", ""confidence"": 1, ""rationale"": ""The text explicitly states the task that needs to be done, which is assigning an owner to the data access task.""}",True,,,assign an owner to the data access task
+The backlog review is planned for next Wednesday.,,next Wednesday,backlog review planned,"{
+  ""person"": null,
+  ""date"": ""next Wednesday"",
+  ""action"": ""backlog review"",
+  ""confidence"": 1,
+  ""rationale"": ""The text directly mentions the action and date, leaving no ambiguity.""
+}","{""person"": null, ""date"": ""next Wednesday"", ""action"": ""backlog review"", ""confidence"": 1, ""rationale"": ""The text directly mentions the action and date, leaving no ambiguity.""}",True,,next Wednesday,backlog review
+Ravi will compare Groq and Gemini outputs on 14 June.,Ravi,14-Jun,compare Groq and Gemini outputs,"{
+  ""person"": ""Ravi"",
+  ""date"": ""14 June"",
+  ""action"": ""compare Groq and Gemini outputs"",
+  ""confidence"": ""1"",
+  ""rationale"": ""The text explicitly mentions Ravi as the person responsible for the action, and 14 June as the date for the action. The action is also clearly stated as comparing Groq and Gemini outputs.""
+}","{""person"": ""Ravi"", ""date"": ""14 June"", ""action"": ""compare Groq and Gemini outputs"", ""confidence"": ""1"", ""rationale"": ""The text explicitly mentions Ravi as the person responsible for the action, and 14 June as the date for the action. The action is also clearly stated as comparing Groq and Gemini outputs.""}",True,Ravi,14 June,compare Groq and Gemini outputs
+Sophie will prepare the mock mode documentation before the interview task launches.,Sophie,before the interview task launches,prepare the mock mode documentation,"{
+  ""person"": ""Sophie"",
+  ""date"": null,
+  ""action"": ""prepare the mock mode documentation"",
+  ""confidence"": 1,
+  ""rationale"": ""The text directly mentions Sophie as the person responsible for the action, and there is no mention of a specific date.""
+}","{""person"": ""Sophie"", ""date"": null, ""action"": ""prepare the mock mode documentation"", ""confidence"": 1, ""rationale"": ""The text directly mentions Sophie as the person responsible for the action, and there is no mention of a specific date.""}",True,Sophie,,prepare the mock mode documentation
+Mark will refactor the evaluation script during sprint 2.,Mark,sprint 2,refactor the evaluation script,"{
+  ""person"": ""Mark"",
+  ""date"": ""sprint 2"",
+  ""action"": ""refactor the evaluation script"",
+  ""confidence"": 1,
+  ""rationale"": ""The text directly mentions Mark as the person responsible for the action, and sprint 2 is the timeframe associated with the action.""
+}","{""person"": ""Mark"", ""date"": ""sprint 2"", ""action"": ""refactor the evaluation script"", ""confidence"": 1, ""rationale"": ""The text directly mentions Mark as the person responsible for the action, and sprint 2 is the timeframe associated with the action.""}",True,Mark,sprint 2,refactor the evaluation script
+Maria asked James to send the revised dashboard by Tuesday. Daniel was copied into the thread for awareness.,James,Tuesday,send the revised dashboard,"{
+  ""person"": ""James"",
+  ""date"": ""Tuesday"",
+  ""action"": ""send the revised dashboard"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text explicitly states that James is being asked to perform the action, making him the most directly responsible person. The date mentioned is a specific day of the week, which is likely a deadline for the action. The action itself is clearly stated as sending the revised dashboard.""
+}","{""person"": ""James"", ""date"": ""Tuesday"", ""action"": ""send the revised dashboard"", ""confidence"": 0.9, ""rationale"": ""The text explicitly states that James is being asked to perform the action, making him the most directly responsible person. The date mentioned is a specific day of the week, which is likely a deadline for the action. The action itself is clearly stated as sending the revised dashboard.""}",True,James,Tuesday,send the revised dashboard
+"We initially suggested Thursday morning, but the client confirmed that Friday at 14:00 works best for the review session.",Client,Friday at 14:00,review session,"{
+  ""person"": ""client"",
+  ""date"": ""Friday at 14:00"",
+  ""action"": ""confirm review session"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The client is the one confirming the time, making them the most directly responsible person. The date mentioned is the specific time confirmed by the client, making it the most directly linked date to the action.""
+}","{""person"": ""client"", ""date"": ""Friday at 14:00"", ""action"": ""confirm review session"", ""confidence"": 0.9, ""rationale"": ""The client is the one confirming the time, making them the most directly responsible person. The date mentioned is the specific time confirmed by the client, making it the most directly linked date to the action.""}",True,client,Friday at 14:00,confirm review session
+"Emailing to finalise meeting with Maria on Friday, cc'd in Daniel for visibility. We would prefer to stick to lunch time, but 14:00 would work too.",Maria,Friday at 14:00,finalise meeting,"{
+  ""person"": ""Maria"",
+  ""date"": ""Friday"",
+  ""action"": ""finalise meeting"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The person most directly responsible for the action is Maria, as the meeting is being finalised with her. The date is specified as Friday, which is the most directly linked date to the action. The action is to finalise the meeting, which is the main point of the sentence.""
+}","{""person"": ""Maria"", ""date"": ""Friday"", ""action"": ""finalise meeting"", ""confidence"": 0.9, ""rationale"": ""The person most directly responsible for the action is Maria, as the meeting is being finalised with her. The date is specified as Friday, which is the most directly linked date to the action. The action is to finalise the meeting, which is the main point of the sentence.""}",True,Maria,Friday,finalise meeting
+"During the weekly steering committee meeting, Sarah discussed several ongoing concerns around data quality and stakeholder alignment. James raised a separate issue regarding delayed access requests from the infrastructure team. Before the meeting closed, Sarah confirmed that she would deliver the updated KPI report by 18 July.",Sarah,18-Jul,deliver the updated KPI report,"{
+  ""person"": ""Sarah"",
+  ""date"": ""18 July"",
+  ""action"": ""deliver the updated KPI report"",
+  ""confidence"": 0.9,
+  ""rationale"": ""Sarah is the one confirming the delivery of the report, making her the most directly responsible person. The date '18 July' is explicitly mentioned as the deadline for the report delivery. The action 'deliver the updated KPI report' is a specific task mentioned in the text.""
+}","{""person"": ""Sarah"", ""date"": ""18 July"", ""action"": ""deliver the updated KPI report"", ""confidence"": 0.9, ""rationale"": ""Sarah is the one confirming the delivery of the report, making her the most directly responsible person. The date '18 July' is explicitly mentioned as the deadline for the report delivery. The action 'deliver the updated KPI report' is a specific task mentioned in the text.""}",True,Sarah,18 July,deliver the updated KPI report
+Tom or Priya should probably follow up with the vendor sometime next week regarding the API outage.,Tom or Priya,next week,follow up with the vendor regarding the API outage,"{
+  ""person"": ""Tom or Priya"",
+  ""date"": ""next week"",
+  ""action"": ""follow up with the vendor regarding the API outage"",
+  ""confidence"": 0.8,
+  ""rationale"": ""Both Tom and Priya are mentioned as responsible for the action, but 'should probably' implies a slight uncertainty. The date 'next week' is the only specific date mentioned, making it the most direct link to the action.""
+}","{""person"": ""Tom or Priya"", ""date"": ""next week"", ""action"": ""follow up with the vendor regarding the API outage"", ""confidence"": 0.8, ""rationale"": ""Both Tom and Priya are mentioned as responsible for the action, but 'should probably' implies a slight uncertainty. The date 'next week' is the only specific date mentioned, making it the most direct link to the action.""}",True,Tom or Priya,next week,follow up with the vendor regarding the API outage
+The migration work has now been completed successfully.,,,migration work completed,"{
+  ""person"": null,
+  ""date"": null,
+  ""action"": ""migration work has now been completed successfully"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly states the completion of the migration work, leaving no ambiguity.""
+}","{""person"": null, ""date"": null, ""action"": ""migration work has now been completed successfully"", ""confidence"": 1, ""rationale"": ""The text explicitly states the completion of the migration work, leaving no ambiguity.""}",True,,,migration work has now been completed successfully
+Rachel prepared the presentation deck yesterday and will send the final version to the client on Monday morning after leadership review.,Rachel,Monday morning,send the final version to the client,"{
+  ""person"": ""Rachel"",
+  ""date"": ""Monday morning"",
+  ""action"": ""send the final version to the client"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text explicitly mentions Rachel's action and the date of the action, making the extraction confident. However, the exact time of Monday morning is not specified, which reduces the confidence slightly.""
+}","{""person"": ""Rachel"", ""date"": ""Monday morning"", ""action"": ""send the final version to the client"", ""confidence"": 0.9, ""rationale"": ""The text explicitly mentions Rachel's action and the date of the action, making the extraction confident. However, the exact time of Monday morning is not specified, which reduces the confidence slightly.""}",True,Rachel,Monday morning,send the final version to the client
+"Following the governance review, Ahmed agreed to provide the revised risk assessment document before the end of the month so the steering committee can approve the rollout.",Ahmed,before the end of the month,provide the revised risk assessment document,"{
+  ""person"": ""Ahmed"",
+  ""date"": ""end of the month"",
+  ""action"": ""provide the revised risk assessment document"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Ahmed as the person responsible for the action, and the date is clearly stated as 'end of the month'. The action is also directly described as 'provide the revised risk assessment document'.""
+}","{""person"": ""Ahmed"", ""date"": ""end of the month"", ""action"": ""provide the revised risk assessment document"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Ahmed as the person responsible for the action, and the date is clearly stated as 'end of the month'. The action is also directly described as 'provide the revised risk assessment document'.""}",True,Ahmed,end of the month,provide the revised risk assessment document
+The session planned for Tuesday has been cancelled. Emily will instead arrange a replacement workshop next Thursday.,Emily,next Thursday,arrange a replacement workshop,"{
+  ""person"": ""Emily"",
+  ""date"": ""next Thursday"",
+  ""action"": ""arrange a replacement workshop"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Emily as the person responsible for arranging the replacement workshop, and next Thursday is the specific date mentioned for the new workshop.""
+}","{""person"": ""Emily"", ""date"": ""next Thursday"", ""action"": ""arrange a replacement workshop"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Emily as the person responsible for arranging the replacement workshop, and next Thursday is the specific date mentioned for the new workshop.""}",True,Emily,next Thursday,arrange a replacement workshop
+Could someone remind Alex that the financial reconciliation needs to be completed before Friday?,Alex,before Friday,complete the financial reconciliation,"{
+  ""person"": ""Alex"",
+  ""date"": ""Friday"",
+  ""action"": ""complete financial reconciliation"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text explicitly mentions Alex as the person responsible for the action, and Friday is the deadline for the action. The action itself is clearly stated as completing the financial reconciliation.""
+}","{""person"": ""Alex"", ""date"": ""Friday"", ""action"": ""complete financial reconciliation"", ""confidence"": 0.9, ""rationale"": ""The text explicitly mentions Alex as the person responsible for the action, and Friday is the deadline for the action. The action itself is clearly stated as completing the financial reconciliation.""}",True,Alex,Friday,complete financial reconciliation
+"Priya mentioned that Daniel may be able to support the onboarding process, but Chloe will lead the client walkthrough next Wednesday.",Chloe,next Wednesday,lead the client walkthrough,"{
+  ""person"": ""Chloe"",
+  ""date"": ""next Wednesday"",
+  ""action"": ""lead the client walkthrough"",
+  ""confidence"": 0.9,
+  ""rationale"": ""Chloe is directly mentioned as the one leading the client walkthrough, making her the most responsible person for this action. The date 'next Wednesday' is also directly linked to this action, making it the most relevant date. Daniel is mentioned as a potential supporter, but Chloe is the one leading the process.""
+}","{""person"": ""Chloe"", ""date"": ""next Wednesday"", ""action"": ""lead the client walkthrough"", ""confidence"": 0.9, ""rationale"": ""Chloe is directly mentioned as the one leading the client walkthrough, making her the most responsible person for this action. The date 'next Wednesday' is also directly linked to this action, making it the most relevant date. Daniel is mentioned as a potential supporter, but Chloe is the one leading the process.""}",True,Chloe,next Wednesday,lead the client walkthrough
+"After several delays, Michael confirmed during today's stand-up that he would submit the final testing evidence by 5pm tomorrow.",Michael,5pm tomorrow,submit the final testing evidence,"{
+  ""person"": ""Michael"",
+  ""date"": ""tomorrow by 5pm"",
+  ""action"": ""submit the final testing evidence"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Michael as the person responsible for the action, and the date is also explicitly mentioned as 'tomorrow by 5pm'.""
+}","{""person"": ""Michael"", ""date"": ""tomorrow by 5pm"", ""action"": ""submit the final testing evidence"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Michael as the person responsible for the action, and the date is also explicitly mentioned as 'tomorrow by 5pm'.""}",True,Michael,tomorrow by 5pm,submit the final testing evidence
+Lucy reviewed the original proposal with the client on Monday. The updated version should now be sent to procurement by Connor before Thursday afternoon.,Connor,Thursday afternoon,send the updated version to procurement,"{
+  ""person"": ""Connor"",
+  ""date"": ""before Thursday afternoon"",
+  ""action"": ""send the updated version to procurement"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text explicitly mentions Connor as the person responsible for sending the updated version, and the date is also clearly stated as before Thursday afternoon. The only uncertainty is the exact time of Thursday afternoon, but it is still a specific enough timeframe to be considered confident.""
+}","{""person"": ""Connor"", ""date"": ""before Thursday afternoon"", ""action"": ""send the updated version to procurement"", ""confidence"": 0.9, ""rationale"": ""The text explicitly mentions Connor as the person responsible for sending the updated version, and the date is also clearly stated as before Thursday afternoon. The only uncertainty is the exact time of Thursday afternoon, but it is still a specific enough timeframe to be considered confident.""}",True,Connor,before Thursday afternoon,send the updated version to procurement
+James and Oliver discussed options for the migration approach. Oliver agreed to draft a recommendation paper for leadership by the end of next week.,Oliver,the end of next week,draft a recommendation paper for leadership,"{
+  ""person"": ""Oliver"",
+  ""date"": ""end of next week"",
+  ""action"": ""draft a recommendation paper for leadership"",
+  ""confidence"": 0.9,
+  ""rationale"": ""Oliver is the one agreeing to perform the action, making him the most directly responsible person. The date mentioned is specific to the action of drafting the paper, making it the most relevant date.""
+}","{""person"": ""Oliver"", ""date"": ""end of next week"", ""action"": ""draft a recommendation paper for leadership"", ""confidence"": 0.9, ""rationale"": ""Oliver is the one agreeing to perform the action, making him the most directly responsible person. The date mentioned is specific to the action of drafting the paper, making it the most relevant date.""}",True,Oliver,end of next week,draft a recommendation paper for leadership
+"Please ignore the earlier request for the dashboard screenshots. Instead, Megan will provide the revised monthly reporting pack by Tuesday morning.",Megan,Tuesday morning,provide the revised monthly reporting pack,"{
+  ""person"": ""Megan"",
+  ""date"": ""Tuesday morning"",
+  ""action"": ""provide the revised monthly reporting pack"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text clearly states that Megan will provide the revised monthly reporting pack, making her the most directly responsible person. The date 'Tuesday morning' is also explicitly mentioned as the deadline for the action.""
+}","{""person"": ""Megan"", ""date"": ""Tuesday morning"", ""action"": ""provide the revised monthly reporting pack"", ""confidence"": 0.9, ""rationale"": ""The text clearly states that Megan will provide the revised monthly reporting pack, making her the most directly responsible person. The date 'Tuesday morning' is also explicitly mentioned as the deadline for the action.""}",True,Megan,Tuesday morning,provide the revised monthly reporting pack
+"The architecture review covered security concerns, access management, and deployment timelines. Rebecca will schedule a follow-up review session for early August.",Rebecca,early August,schedule a follow-up review session,"{
+  ""person"": ""Rebecca"",
+  ""date"": ""early August"",
+  ""action"": ""schedule a follow-up review session"",
+  ""confidence"": 0.9,
+  ""rationale"": ""Rebecca is directly mentioned as responsible for scheduling the follow-up review session, making her the most likely person responsible. The date 'early August' is specifically mentioned as the time frame for the follow-up review, making it the most directly linked date to the action.""
+}","{""person"": ""Rebecca"", ""date"": ""early August"", ""action"": ""schedule a follow-up review session"", ""confidence"": 0.9, ""rationale"": ""Rebecca is directly mentioned as responsible for scheduling the follow-up review session, making her the most likely person responsible. The date 'early August' is specifically mentioned as the time frame for the follow-up review, making it the most directly linked date to the action.""}",True,Rebecca,early August,schedule a follow-up review session
+"Although Daniel originally planned to run the workshop, Sophie will now facilitate the client training session on 3 September.",Sophie,03-Sep,facilitate the client training session,"{
+  ""person"": ""Sophie"",
+  ""date"": ""3 September"",
+  ""action"": ""facilitate the client training session"",
+  ""confidence"": 1,
+  ""rationale"": ""Sophie is directly mentioned as the one facilitating the session, making her the most responsible person. The date '3 September' is explicitly mentioned as the date for the session.""
+}","{""person"": ""Sophie"", ""date"": ""3 September"", ""action"": ""facilitate the client training session"", ""confidence"": 1, ""rationale"": ""Sophie is directly mentioned as the one facilitating the session, making her the most responsible person. The date '3 September' is explicitly mentioned as the date for the session.""}",True,Sophie,3 September,facilitate the client training session
+Ben shared concerns around incomplete source data during the steering committee meeting. He will escalate the issue to governance next Monday.,Ben,next Monday,escalate the issue to governance,"{
+  ""person"": ""Ben"",
+  ""date"": ""next Monday"",
+  ""action"": ""escalate the issue to governance"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text explicitly mentions Ben as the person responsible for escalating the issue, and 'next Monday' is the specific date mentioned as the deadline for escalation. The action is also clearly stated as escalating the issue to governance.""
+}","{""person"": ""Ben"", ""date"": ""next Monday"", ""action"": ""escalate the issue to governance"", ""confidence"": 0.9, ""rationale"": ""The text explicitly mentions Ben as the person responsible for escalating the issue, and 'next Monday' is the specific date mentioned as the deadline for escalation. The action is also clearly stated as escalating the issue to governance.""}",True,Ben,next Monday,escalate the issue to governance
+Claire mentioned several possible delivery windows including Wednesday morning and Thursday afternoon. The team finally agreed on Thursday afternoon for the rollout.,The team,Thursday afternoon,rollout,"{
+  ""person"": ""Claire"",
+  ""date"": ""Thursday afternoon"",
+  ""action"": ""mentioned possible delivery windows and agreed on rollout"",
+  ""confidence"": 0.8,
+  ""rationale"": ""Claire is the one who mentioned the delivery windows, and the team's agreement is directly linked to her suggestions. The date 'Thursday afternoon' is explicitly mentioned as the agreed-upon time for the rollout.""
+}","{""person"": ""Claire"", ""date"": ""Thursday afternoon"", ""action"": ""mentioned possible delivery windows and agreed on rollout"", ""confidence"": 0.8, ""rationale"": ""Claire is the one who mentioned the delivery windows, and the team's agreement is directly linked to her suggestions. The date 'Thursday afternoon' is explicitly mentioned as the agreed-upon time for the rollout.""}",True,Claire,Thursday afternoon,mentioned possible delivery windows and agreed on rollout
+"Raj reviewed the supplier contract and highlighted several risks. Before leaving the meeting, he committed to sending an updated version to legal by Friday.",Raj,Friday,send an updated version to legal,"{
+  ""person"": ""Raj"",
+  ""date"": ""Friday"",
+  ""action"": ""send an updated version of the supplier contract to legal"",
+  ""confidence"": 1,
+  ""rationale"": ""Raj is the one performing the action, and the date is explicitly mentioned as a deadline for the action.""
+}","{""person"": ""Raj"", ""date"": ""Friday"", ""action"": ""send an updated version of the supplier contract to legal"", ""confidence"": 1, ""rationale"": ""Raj is the one performing the action, and the date is explicitly mentioned as a deadline for the action.""}",True,Raj,Friday,send an updated version of the supplier contract to legal
+"Emma was unavailable for the first workshop, but she will attend the client checkpoint on 12 June alongside Natalie.",Emma,12-Jun,attend the client checkpoint,"{
+  ""person"": ""Emma"",
+  ""date"": ""12 June"",
+  ""action"": ""attend the client checkpoint"",
+  ""confidence"": 0.8,
+  ""rationale"": ""Emma is the main person mentioned in the context of the action, and the date is explicitly stated as 12 June, which is directly linked to the action of attending the client checkpoint.""
+}","{""person"": ""Emma"", ""date"": ""12 June"", ""action"": ""attend the client checkpoint"", ""confidence"": 0.8, ""rationale"": ""Emma is the main person mentioned in the context of the action, and the date is explicitly stated as 12 June, which is directly linked to the action of attending the client checkpoint.""}",True,Emma,12 June,attend the client checkpoint
+The backlog refinement session identified multiple issues with data quality and missing metadata. Andrew will coordinate remediation activities over the next two weeks.,Andrew,the next two weeks,coordinate remediation activities,"{
+  ""person"": ""Andrew"",
+  ""date"": ""next two weeks"",
+  ""action"": ""coordinate remediation activities"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text explicitly mentions Andrew as the person responsible for the action, and the timeframe 'next two weeks' is directly linked to the action. The action itself is clearly stated as 'coordinate remediation activities'.""
+}","{""person"": ""Andrew"", ""date"": ""next two weeks"", ""action"": ""coordinate remediation activities"", ""confidence"": 0.9, ""rationale"": ""The text explicitly mentions Andrew as the person responsible for the action, and the timeframe 'next two weeks' is directly linked to the action. The action itself is clearly stated as 'coordinate remediation activities'.""}",True,Andrew,next two weeks,coordinate remediation activities
+Please note that the Friday deployment has been postponed. Kevin will confirm a revised deployment schedule early next week.,Kevin,early next week,confirm a revised deployment schedule,"{
+  ""person"": ""Kevin"",
+  ""date"": ""early next week"",
+  ""action"": ""confirm a revised deployment schedule"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text explicitly mentions Kevin as the person responsible for confirming the revised deployment schedule. The date 'early next week' is mentioned as the timeframe for the confirmation, and it is directly linked to the action of confirming the revised deployment schedule.""
+}","{""person"": ""Kevin"", ""date"": ""early next week"", ""action"": ""confirm a revised deployment schedule"", ""confidence"": 0.9, ""rationale"": ""The text explicitly mentions Kevin as the person responsible for confirming the revised deployment schedule. The date 'early next week' is mentioned as the timeframe for the confirmation, and it is directly linked to the action of confirming the revised deployment schedule.""}",True,Kevin,early next week,confirm a revised deployment schedule
+Isabella reviewed the outputs from the pilot model and suggested several changes to improve consistency. She plans to share revised prompts by tomorrow morning.,Isabella,tomorrow morning,share revised prompts,"{
+  ""person"": ""Isabella"",
+  ""date"": ""tomorrow morning"",
+  ""action"": ""share revised prompts"",
+  ""confidence"": 1,
+  ""rationale"": ""Isabella is the only person mentioned in the text, and the action is directly linked to her plan. The date is explicitly mentioned as 'tomorrow morning', providing a clear timeline for the action.""
+}","{""person"": ""Isabella"", ""date"": ""tomorrow morning"", ""action"": ""share revised prompts"", ""confidence"": 1, ""rationale"": ""Isabella is the only person mentioned in the text, and the action is directly linked to her plan. The date is explicitly mentioned as 'tomorrow morning', providing a clear timeline for the action.""}",True,Isabella,tomorrow morning,share revised prompts
+"Following yesterday's outage, support teams discussed whether Priya or Marcus should contact the vendor. Priya eventually agreed to handle communications before close of business.",Priya,before close of business,handle communications with the vendor,"{
+  ""person"": ""Priya"",
+  ""date"": ""close of business"",
+  ""action"": ""handle communications"",
+  ""confidence"": 0.9,
+  ""rationale"": ""Priya is directly mentioned as the one who will handle communications, and the other person (Marcus) is mentioned in the context of a discussion about who should do it. The date is explicitly mentioned as 'close of business', which is a specific time period.""
+}","{""person"": ""Priya"", ""date"": ""close of business"", ""action"": ""handle communications"", ""confidence"": 0.9, ""rationale"": ""Priya is directly mentioned as the one who will handle communications, and the other person (Marcus) is mentioned in the context of a discussion about who should do it. The date is explicitly mentioned as 'close of business', which is a specific time period.""}",True,Priya,close of business,handle communications
+Oliver prepared draft recommendations for the board last week. Final approval is expected during the governance review on 21 August.,,21-Aug,governance review,"{
+  ""person"": ""Oliver"",
+  ""date"": ""21 August"",
+  ""action"": ""prepared draft recommendations for the board"",
+  ""confidence"": 0.9,
+  ""rationale"": ""Oliver is directly mentioned as the one who prepared the recommendations, making it the most likely choice for the person responsible. The date '21 August' is specifically mentioned as the time for final approval, making it the most relevant date for the action.""
+}","{""person"": ""Oliver"", ""date"": ""21 August"", ""action"": ""prepared draft recommendations for the board"", ""confidence"": 0.9, ""rationale"": ""Oliver is directly mentioned as the one who prepared the recommendations, making it the most likely choice for the person responsible. The date '21 August' is specifically mentioned as the time for final approval, making it the most relevant date for the action.""}",True,Oliver,21 August,prepared draft recommendations for the board
+"The team debated several options for the reporting cadence. Ultimately, Sarah agreed to produce weekly status updates every Friday.",Sarah,every Friday,produce weekly status updates,"{
+  ""person"": ""Sarah"",
+  ""date"": ""every Friday"",
+  ""action"": ""produce weekly status updates"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly states that Sarah agreed to the action, making her the most directly responsible person. The date 'every Friday' is directly linked to the action of producing weekly updates.""
+}","{""person"": ""Sarah"", ""date"": ""every Friday"", ""action"": ""produce weekly status updates"", ""confidence"": 1, ""rationale"": ""The text explicitly states that Sarah agreed to the action, making her the most directly responsible person. The date 'every Friday' is directly linked to the action of producing weekly updates.""}",True,Sarah,every Friday,produce weekly status updates
+"While the original scope focused on migration support, Daniel has now also been asked to coordinate user training sessions starting next month.",Daniel,next month,coordinate user training sessions,"{
+  ""person"": ""Daniel"",
+  ""date"": ""next month"",
+  ""action"": ""coordinate user training sessions"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Daniel's new task, making it clear that he is the person responsible for the action. The date 'next month' is also explicitly mentioned as the time when the training sessions will start. There is no ambiguity in the text, making the confidence level 1.""
+}","{""person"": ""Daniel"", ""date"": ""next month"", ""action"": ""coordinate user training sessions"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Daniel's new task, making it clear that he is the person responsible for the action. The date 'next month' is also explicitly mentioned as the time when the training sessions will start. There is no ambiguity in the text, making the confidence level 1.""}",True,Daniel,next month,coordinate user training sessions
+"The audit findings were discussed at length during the risk meeting. Before closing the session, Karen committed to providing a remediation plan by the end of the quarter.",Karen,the end of the quarter,provide a remediation plan,"{
+  ""person"": ""Karen"",
+  ""date"": ""end of the quarter"",
+  ""action"": ""providing a remediation plan"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text explicitly mentions Karen's commitment to providing a remediation plan, making her the most directly responsible person. The date 'end of the quarter' is also explicitly mentioned as the deadline for the action. There is a high confidence in the extracted values as the information is clear and unambiguous.""
+}","{""person"": ""Karen"", ""date"": ""end of the quarter"", ""action"": ""providing a remediation plan"", ""confidence"": 0.9, ""rationale"": ""The text explicitly mentions Karen's commitment to providing a remediation plan, making her the most directly responsible person. The date 'end of the quarter' is also explicitly mentioned as the deadline for the action. There is a high confidence in the extracted values as the information is clear and unambiguous.""}",True,Karen,end of the quarter,providing a remediation plan
+"Chris was initially responsible for organising the steering committee, however this responsibility has now moved to Anita who will arrange the next session for 10 July.",Anita,10-Jul,arrange the next steering committee session,"{
+  ""person"": ""Anita"",
+  ""date"": ""10 July"",
+  ""action"": ""arrange the next session"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text explicitly states that Anita is now responsible for organising the steering committee, and that she will arrange the next session. Chris is mentioned as the initial responsible person, but the responsibility has moved to Anita.""
+}","{""person"": ""Anita"", ""date"": ""10 July"", ""action"": ""arrange the next session"", ""confidence"": 0.9, ""rationale"": ""The text explicitly states that Anita is now responsible for organising the steering committee, and that she will arrange the next session. Chris is mentioned as the initial responsible person, but the responsibility has moved to Anita.""}",True,Anita,10 July,arrange the next session
+"After reviewing the stakeholder feedback, Hannah suggested delaying the rollout until September. The team agreed that Hannah would communicate the updated timeline to the client tomorrow.",Hannah,tomorrow,communicate the updated timeline to the client,"{
+  ""person"": ""Hannah"",
+  ""date"": ""tomorrow"",
+  ""action"": ""communicate the updated timeline to the client"",
+  ""confidence"": 0.9,
+  ""rationale"": ""Hannah is directly responsible for communicating the updated timeline, and the team has agreed to this action. The date 'tomorrow' is explicitly mentioned as the deadline for this action.""
+}","{""person"": ""Hannah"", ""date"": ""tomorrow"", ""action"": ""communicate the updated timeline to the client"", ""confidence"": 0.9, ""rationale"": ""Hannah is directly responsible for communicating the updated timeline, and the team has agreed to this action. The date 'tomorrow' is explicitly mentioned as the deadline for this action.""}",True,Hannah,tomorrow,communicate the updated timeline to the client
+Several attendees raised concerns about model hallucinations during the AI governance session. Marcus agreed to prepare a short risk summary for leadership by Wednesday.,Marcus,Wednesday,prepare a short risk summary for leadership,"{
+  ""person"": ""Marcus"",
+  ""date"": ""Wednesday"",
+  ""action"": ""prepare a short risk summary for leadership"",
+  ""confidence"": 0.9,
+  ""rationale"": ""Marcus is directly mentioned as agreeing to perform the action, and Wednesday is specified as the deadline for the action.""
+}","{""person"": ""Marcus"", ""date"": ""Wednesday"", ""action"": ""prepare a short risk summary for leadership"", ""confidence"": 0.9, ""rationale"": ""Marcus is directly mentioned as agreeing to perform the action, and Wednesday is specified as the deadline for the action.""}",True,Marcus,Wednesday,prepare a short risk summary for leadership
+The original invoice was rejected due to missing purchase order details. Finance confirmed that Lucy will resubmit the corrected invoice by Monday afternoon.,Lucy,Monday afternoon,resubmit the corrected invoice,"{
+  ""person"": ""Lucy"",
+  ""date"": ""Monday afternoon"",
+  ""action"": ""resubmit the corrected invoice"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text explicitly mentions Lucy as the person responsible for resubmitting the invoice. The date 'Monday afternoon' is also explicitly mentioned as the deadline for resubmission. The action is clearly stated as 'resubmit the corrected invoice'.""
+}","{""person"": ""Lucy"", ""date"": ""Monday afternoon"", ""action"": ""resubmit the corrected invoice"", ""confidence"": 0.9, ""rationale"": ""The text explicitly mentions Lucy as the person responsible for resubmitting the invoice. The date 'Monday afternoon' is also explicitly mentioned as the deadline for resubmission. The action is clearly stated as 'resubmit the corrected invoice'.""}",True,Lucy,Monday afternoon,resubmit the corrected invoice
+James raised concerns about the reporting process during the steering committee meeting. The data engineering team will provide an updated remediation plan by Friday.,Data engineering team,Friday,provide an updated remediation plan,"{
+  ""person"": ""James"",
+  ""date"": ""Friday"",
+  ""action"": ""provide an updated remediation plan"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text clearly mentions James as the person raising concerns, and the date 'Friday' is directly linked to the action of providing an updated remediation plan. The action is also explicitly stated as 'provide an updated remediation plan'.""
+}","{""person"": ""James"", ""date"": ""Friday"", ""action"": ""provide an updated remediation plan"", ""confidence"": 0.9, ""rationale"": ""The text clearly mentions James as the person raising concerns, and the date 'Friday' is directly linked to the action of providing an updated remediation plan. The action is also explicitly stated as 'provide an updated remediation plan'.""}",True,James,Friday,provide an updated remediation plan
+Sarah reviewed the onboarding materials with the client. The client requested an updated training guide by next Wednesday.,Client,next Wednesday,provide an updated training guide,"{
+  ""person"": ""Sarah"",
+  ""date"": ""next Wednesday"",
+  ""action"": ""reviewed the onboarding materials with the client"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The person most directly responsible for the action is Sarah, as she is the one performing the review. The date 'next Wednesday' is the most directly linked to the action, as it is the deadline for the client's request. The action is a specific task described in the text.""
+}","{""person"": ""Sarah"", ""date"": ""next Wednesday"", ""action"": ""reviewed the onboarding materials with the client"", ""confidence"": 0.9, ""rationale"": ""The person most directly responsible for the action is Sarah, as she is the one performing the review. The date 'next Wednesday' is the most directly linked to the action, as it is the deadline for the client's request. The action is a specific task described in the text.""}",True,Sarah,next Wednesday,reviewed the onboarding materials with the client
+Priya discussed the API outage with Tom and Marcus. Marcus agreed to contact the vendor before close of business.,Marcus,before close of business,contact the vendor,"{
+  ""person"": ""Marcus"",
+  ""date"": ""close of business"",
+  ""action"": ""contact the vendor"",
+  ""confidence"": 0.9,
+  ""rationale"": ""Marcus is the one who agreed to contact the vendor, making him the most directly responsible person for the action. The date 'close of business' is the specific deadline mentioned for the action.""
+}","{""person"": ""Marcus"", ""date"": ""close of business"", ""action"": ""contact the vendor"", ""confidence"": 0.9, ""rationale"": ""Marcus is the one who agreed to contact the vendor, making him the most directly responsible person for the action. The date 'close of business' is the specific deadline mentioned for the action.""}",True,Marcus,close of business,contact the vendor
+Daniel attended the governance review alongside Emma. The governance team will publish the final decision on Monday.,Governance team,Monday,publish the final decision,"{
+  ""person"": ""Daniel"",
+  ""date"": ""Monday"",
+  ""action"": ""publish the final decision"",
+  ""confidence"": 0.8,
+  ""rationale"": ""Daniel is mentioned as attending the governance review, implying he is involved in the decision-making process. The governance team is responsible for publishing the final decision, but Daniel is the most directly mentioned person in the context of the action.""
+}","{""person"": ""Daniel"", ""date"": ""Monday"", ""action"": ""publish the final decision"", ""confidence"": 0.8, ""rationale"": ""Daniel is mentioned as attending the governance review, implying he is involved in the decision-making process. The governance team is responsible for publishing the final decision, but Daniel is the most directly mentioned person in the context of the action.""}",True,Daniel,Monday,publish the final decision
+The client met with Rachel to discuss rollout planning. The client will confirm the preferred deployment window by Thursday afternoon.,Client,Thursday afternoon,confirm the preferred deployment window,"{
+  ""person"": ""Rachel"",
+  ""date"": ""Thursday afternoon"",
+  ""action"": ""discuss rollout planning"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The client is the one confirming the deployment window, but the main discussion is with Rachel, making her the most directly responsible person. The date is explicitly mentioned as the deadline for the client's confirmation.""
+}","{""person"": ""Rachel"", ""date"": ""Thursday afternoon"", ""action"": ""discuss rollout planning"", ""confidence"": 0.9, ""rationale"": ""The client is the one confirming the deployment window, but the main discussion is with Rachel, making her the most directly responsible person. The date is explicitly mentioned as the deadline for the client's confirmation.""}",True,Rachel,Thursday afternoon,discuss rollout planning
+Oliver presented the draft recommendations to leadership. Leadership requested a revised version by next Friday.,Leadership,next Friday,provide a revised version,"{
+  ""person"": ""Oliver"",
+  ""date"": ""next Friday"",
+  ""action"": ""presented the draft recommendations to leadership"",
+  ""confidence"": 1,
+  ""rationale"": ""Oliver is the one performing the action of presenting, and next Friday is the specific date mentioned as a deadline for the revised version.""
+}","{""person"": ""Oliver"", ""date"": ""next Friday"", ""action"": ""presented the draft recommendations to leadership"", ""confidence"": 1, ""rationale"": ""Oliver is the one performing the action of presenting, and next Friday is the specific date mentioned as a deadline for the revised version.""}",True,Oliver,next Friday,presented the draft recommendations to leadership
+James and Sophie reviewed the migration plan. The infrastructure team will complete the environment build by 15 July.,Infrastructure team,15-Jul,complete the environment build,"{
+  ""person"": ""James and Sophie"",
+  ""date"": ""15 July"",
+  ""action"": ""reviewed the migration plan"",
+  ""confidence"": 0.8,
+  ""rationale"": ""The text mentions James and Sophie as the ones who reviewed the plan, making them the most directly responsible people. The date '15 July' is explicitly mentioned as the deadline for the environment build, which is the most directly linked date to the action. However, the confidence is 0.8 due to the uncertainty of whether James and Sophie are the only ones responsible or if they are part of a larger team.""
+}","{""person"": ""James and Sophie"", ""date"": ""15 July"", ""action"": ""reviewed the migration plan"", ""confidence"": 0.8, ""rationale"": ""The text mentions James and Sophie as the ones who reviewed the plan, making them the most directly responsible people. The date '15 July' is explicitly mentioned as the deadline for the environment build, which is the most directly linked date to the action. However, the confidence is 0.8 due to the uncertainty of whether James and Sophie are the only ones responsible or if they are part of a larger team.""}",True,James and Sophie,15 July,reviewed the migration plan
+Lucy discussed testing progress with Ben. The QA team will provide an updated defect summary tomorrow morning.,QA team,tomorrow morning,provide an updated defect summary,"{
+  ""person"": ""Lucy"",
+  ""date"": ""tomorrow morning"",
+  ""action"": ""discussed testing progress"",
+  ""confidence"": 0.9,
+  ""rationale"": ""Lucy is the one mentioned as discussing testing progress, making her the most directly responsible person. The date 'tomorrow morning' is directly linked to the action of the QA team providing an updated defect summary.""
+}","{""person"": ""Lucy"", ""date"": ""tomorrow morning"", ""action"": ""discussed testing progress"", ""confidence"": 0.9, ""rationale"": ""Lucy is the one mentioned as discussing testing progress, making her the most directly responsible person. The date 'tomorrow morning' is directly linked to the action of the QA team providing an updated defect summary.""}",True,Lucy,tomorrow morning,discussed testing progress
+The steering committee reviewed the project risks with Sarah. The committee requested a revised risk register by Monday morning.,Steering committee,Monday morning,provide a revised risk register,"{
+  ""person"": ""Sarah"",
+  ""date"": ""Monday morning"",
+  ""action"": ""submit a revised risk register"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Sarah as the person responsible for the action, and the date is directly linked to the action as a deadline.""
+}","{""person"": ""Sarah"", ""date"": ""Monday morning"", ""action"": ""submit a revised risk register"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Sarah as the person responsible for the action, and the date is directly linked to the action as a deadline.""}",True,Sarah,Monday morning,submit a revised risk register
+Maria walked the client through the prototype. The client will share consolidated feedback by next Tuesday.,Client,next Tuesday,share consolidated feedback,"{
+  ""person"": ""Maria"",
+  ""date"": ""next Tuesday"",
+  ""action"": ""walked the client through the prototype"",
+  ""confidence"": 1,
+  ""rationale"": ""The person most directly responsible for the action is Maria, as she is performing the action of walking the client through the prototype. The date most directly linked to the action is next Tuesday, as it is the deadline for the client to share consolidated feedback.""
+}","{""person"": ""Maria"", ""date"": ""next Tuesday"", ""action"": ""walked the client through the prototype"", ""confidence"": 1, ""rationale"": ""The person most directly responsible for the action is Maria, as she is performing the action of walking the client through the prototype. The date most directly linked to the action is next Tuesday, as it is the deadline for the client to share consolidated feedback.""}",True,Maria,next Tuesday,walked the client through the prototype
+"Daniel suggested delaying the rollout. Following discussion, the client agreed to communicate the revised timeline by Friday.",Client,Friday,communicate the revised timeline,"{
+  ""person"": ""Daniel"",
+  ""date"": ""Friday"",
+  ""action"": ""delay the rollout"",
+  ""confidence"": 0.9,
+  ""rationale"": ""Daniel is the one who suggested delaying the rollout, making him the most directly responsible person for this action. The date 'Friday' is mentioned as the deadline for the client to communicate the revised timeline, making it the most directly linked date to the action.""
+}","{""person"": ""Daniel"", ""date"": ""Friday"", ""action"": ""delay the rollout"", ""confidence"": 0.9, ""rationale"": ""Daniel is the one who suggested delaying the rollout, making him the most directly responsible person for this action. The date 'Friday' is mentioned as the deadline for the client to communicate the revised timeline, making it the most directly linked date to the action.""}",True,Daniel,Friday,delay the rollout
+Tom reviewed the latest metrics with Chloe. The analytics team will produce an updated dashboard by Wednesday.,Analytics team,Wednesday,produce an updated dashboard,"{
+  ""person"": ""Tom"",
+  ""date"": ""Wednesday"",
+  ""action"": ""reviewed the latest metrics with Chloe"",
+  ""confidence"": 0.8,
+  ""rationale"": ""Tom is the one performing the action of reviewing metrics, Chloe is mentioned as the person Tom is reviewing with, but the action is centered around Tom's review.""
+}","{""person"": ""Tom"", ""date"": ""Wednesday"", ""action"": ""reviewed the latest metrics with Chloe"", ""confidence"": 0.8, ""rationale"": ""Tom is the one performing the action of reviewing metrics, Chloe is mentioned as the person Tom is reviewing with, but the action is centered around Tom's review.""}",True,Tom,Wednesday,reviewed the latest metrics with Chloe
+Emma and Natalie attended the checkpoint meeting. The client requested an additional workshop for early September.,Client,early September,arrange an additional workshop,"{
+  ""person"": ""Emma and Natalie"",
+  ""date"": ""early September"",
+  ""action"": ""attended the checkpoint meeting"",
+  ""confidence"": 0.8,
+  ""rationale"": ""The text explicitly mentions Emma and Natalie as the attendees of the meeting. The date 'early September' is mentioned as the time frame for the additional workshop requested by the client, which is the most directly linked date to the action. The action 'attended the checkpoint meeting' is a clear and direct action mentioned in the text.""
+}","{""person"": ""Emma and Natalie"", ""date"": ""early September"", ""action"": ""attended the checkpoint meeting"", ""confidence"": 0.8, ""rationale"": ""The text explicitly mentions Emma and Natalie as the attendees of the meeting. The date 'early September' is mentioned as the time frame for the additional workshop requested by the client, which is the most directly linked date to the action. The action 'attended the checkpoint meeting' is a clear and direct action mentioned in the text.""}",True,Emma and Natalie,early September,attended the checkpoint meeting
+James spoke with the vendor regarding outstanding issues. The vendor committed to providing an update by 5pm tomorrow.,Vendor,5pm tomorrow,provide an update,"{
+  ""person"": ""James"",
+  ""date"": ""tomorrow by 5pm"",
+  ""action"": ""vendor committed to providing an update"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text explicitly mentions James as the person responsible for the action, and the date is clearly stated as 'tomorrow by 5pm'. The action is also directly mentioned as the vendor committing to provide an update.""
+}","{""person"": ""James"", ""date"": ""tomorrow by 5pm"", ""action"": ""vendor committed to providing an update"", ""confidence"": 0.9, ""rationale"": ""The text explicitly mentions James as the person responsible for the action, and the date is clearly stated as 'tomorrow by 5pm'. The action is also directly mentioned as the vendor committing to provide an update.""}",True,James,tomorrow by 5pm,vendor committed to providing an update
+Sarah reviewed the proposed changes with the architecture team. The architecture team will document the agreed approach by Monday.,Architecture team,Monday,document the agreed approach,"{
+  ""person"": ""Sarah"",
+  ""date"": ""Monday"",
+  ""action"": ""document the agreed approach"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text mentions Sarah as the one who reviewed the proposed changes, indicating she is the main person responsible for the action. The date 'Monday' is directly linked to the action of documenting the agreed approach, as it is the deadline for this task. The action is clearly stated as 'document the agreed approach'.""
+}","{""person"": ""Sarah"", ""date"": ""Monday"", ""action"": ""document the agreed approach"", ""confidence"": 0.9, ""rationale"": ""The text mentions Sarah as the one who reviewed the proposed changes, indicating she is the main person responsible for the action. The date 'Monday' is directly linked to the action of documenting the agreed approach, as it is the deadline for this task. The action is clearly stated as 'document the agreed approach'.""}",True,Sarah,Monday,document the agreed approach
+The client raised concerns regarding reporting delays. Rebecca agreed to investigate the issue and provide findings next week.,Rebecca,next week,provide findings,"{
+  ""person"": ""Rebecca"",
+  ""date"": ""next week"",
+  ""action"": ""investigate the issue and provide findings"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text clearly states that Rebecca agreed to investigate the issue, making her the most directly responsible person. The date 'next week' is also explicitly mentioned as the deadline for providing findings. The action is fully described in the sentence.""
+}","{""person"": ""Rebecca"", ""date"": ""next week"", ""action"": ""investigate the issue and provide findings"", ""confidence"": 0.9, ""rationale"": ""The text clearly states that Rebecca agreed to investigate the issue, making her the most directly responsible person. The date 'next week' is also explicitly mentioned as the deadline for providing findings. The action is fully described in the sentence.""}",True,Rebecca,next week,investigate the issue and provide findings
+Marcus discussed the outage with Priya. Support teams will complete a root cause analysis before Friday.,Support teams,before Friday,complete a root cause analysis,"{
+  ""person"": ""Marcus"",
+  ""date"": ""Friday"",
+  ""action"": ""complete a root cause analysis"",
+  ""confidence"": 0.9,
+  ""rationale"": ""Marcus is the one discussing the outage, indicating he is likely responsible for the action. The deadline of 'before Friday' suggests that Friday is the relevant date. The action is directly stated as 'complete a root cause analysis'.""
+}","{""person"": ""Marcus"", ""date"": ""Friday"", ""action"": ""complete a root cause analysis"", ""confidence"": 0.9, ""rationale"": ""Marcus is the one discussing the outage, indicating he is likely responsible for the action. The deadline of 'before Friday' suggests that Friday is the relevant date. The action is directly stated as 'complete a root cause analysis'.""}",True,Marcus,Friday,complete a root cause analysis
+The steering committee reviewed several deployment options. The delivery team will recommend a preferred option by the end of the month.,Delivery team,end of the month,recommend a preferred option,"{
+  ""person"": ""delivery team"",
+  ""date"": ""end of the month"",
+  ""action"": ""recommend a preferred deployment option"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The delivery team is directly responsible for the recommendation, and the end of the month is the specific deadline mentioned for this action.""
+}","{""person"": ""delivery team"", ""date"": ""end of the month"", ""action"": ""recommend a preferred deployment option"", ""confidence"": 0.9, ""rationale"": ""The delivery team is directly responsible for the recommendation, and the end of the month is the specific deadline mentioned for this action.""}",True,delivery team,end of the month,recommend a preferred deployment option
+Ben and Oliver reviewed the proposal with the client. The client will provide formal approval by Tuesday afternoon.,Client,Tuesday afternoon,provide formal approval,"{
+  ""person"": ""Ben and Oliver"",
+  ""date"": ""Tuesday afternoon"",
+  ""action"": ""reviewed the proposal with the client"",
+  ""confidence"": 0.9,
+  ""rationale"": ""Multiple people are mentioned, but 'Ben and Oliver' are directly linked to the action of reviewing the proposal. The date 'Tuesday afternoon' is directly linked to the client's formal approval, which is the next step in the process.""
+}","{""person"": ""Ben and Oliver"", ""date"": ""Tuesday afternoon"", ""action"": ""reviewed the proposal with the client"", ""confidence"": 0.9, ""rationale"": ""Multiple people are mentioned, but 'Ben and Oliver' are directly linked to the action of reviewing the proposal. The date 'Tuesday afternoon' is directly linked to the client's formal approval, which is the next step in the process.""}",True,Ben and Oliver,Tuesday afternoon,reviewed the proposal with the client
+The governance team discussed several compliance concerns with Ahmed. Ahmed will prepare a summary paper by Wednesday morning.,Ahmed,Wednesday morning,prepare a summary paper,"{
+  ""person"": ""Ahmed"",
+  ""date"": ""Wednesday morning"",
+  ""action"": ""prepare a summary paper"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly mentions Ahmed as the person responsible for the action, and Wednesday morning is the specific deadline for the action.""
+}","{""person"": ""Ahmed"", ""date"": ""Wednesday morning"", ""action"": ""prepare a summary paper"", ""confidence"": 1, ""rationale"": ""The text explicitly mentions Ahmed as the person responsible for the action, and Wednesday morning is the specific deadline for the action.""}",True,Ahmed,Wednesday morning,prepare a summary paper
+James suggested updating the reporting process. Sarah agreed to prepare the revised proposal by Friday.,Sarah,Friday,prepare the revised proposal,"{
+  ""person"": ""Sarah"",
+  ""date"": ""Friday"",
+  ""action"": ""prepare the revised proposal"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text explicitly mentions Sarah's agreement to prepare the proposal, making her the most directly responsible person. The date 'Friday' is mentioned as the deadline for the proposal, making it the most relevant date. The action 'prepare the revised proposal' is directly linked to Sarah's agreement.""
+}","{""person"": ""Sarah"", ""date"": ""Friday"", ""action"": ""prepare the revised proposal"", ""confidence"": 0.9, ""rationale"": ""The text explicitly mentions Sarah's agreement to prepare the proposal, making her the most directly responsible person. The date 'Friday' is mentioned as the deadline for the proposal, making it the most relevant date. The action 'prepare the revised proposal' is directly linked to Sarah's agreement.""}",True,Sarah,Friday,prepare the revised proposal
+"Daniel originally planned to present the findings at 9 am. Following the steering committee discussion, Rebecca will step in.",Rebecca,9:00 AM,present the findings,"{
+  ""person"": ""Rebecca"",
+  ""date"": ""9 am"",
+  ""action"": ""step in"",
+  ""confidence"": 0.8,
+  ""rationale"": ""The text mentions Rebecca as the one stepping in after the discussion, indicating she is the most directly responsible person for this action. The date '9 am' is mentioned as the time for the presentation, which Rebecca will be taking over. The action 'step in' is a clear indication of what Rebecca will be doing.""
+}","{""person"": ""Rebecca"", ""date"": ""9 am"", ""action"": ""step in"", ""confidence"": 0.8, ""rationale"": ""The text mentions Rebecca as the one stepping in after the discussion, indicating she is the most directly responsible person for this action. The date '9 am' is mentioned as the time for the presentation, which Rebecca will be taking over. The action 'step in' is a clear indication of what Rebecca will be doing.""}",True,Rebecca,9 am,step in
+Maria asked James to send the revised prompts by Friday. Daniel was copied into the email chain.,james,Friday,Send Revised Prompts,"{
+  ""person"": ""James"",
+  ""date"": ""Friday"",
+  ""action"": ""send the revised prompts"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text explicitly states that James is being asked to perform the action, making him the most directly responsible person. The date 'Friday' is mentioned as a deadline for the action, and it is the only specific date mentioned in the text. The confidence is high because the text clearly states the action and the person responsible.""
+}","{""person"": ""James"", ""date"": ""Friday"", ""action"": ""send the revised prompts"", ""confidence"": 0.9, ""rationale"": ""The text explicitly states that James is being asked to perform the action, making him the most directly responsible person. The date 'Friday' is mentioned as a deadline for the action, and it is the only specific date mentioned in the text. The confidence is high because the text clearly states the action and the person responsible.""}",True,James,Friday,send the revised prompts
+Sarah requested that Tom update the risk register by Monday.,Tom,Monday,Update risk register,"{
+  ""person"": ""Tom"",
+  ""date"": ""Monday"",
+  ""action"": ""update the risk register"",
+  ""confidence"": 1,
+  ""rationale"": ""The text explicitly states that Tom is responsible for the action, and the date is also explicitly mentioned as Monday.""
+}","{""person"": ""Tom"", ""date"": ""Monday"", ""action"": ""update the risk register"", ""confidence"": 1, ""rationale"": ""The text explicitly states that Tom is responsible for the action, and the date is also explicitly mentioned as Monday.""}",True,Tom,Monday,update the risk register
+Priya escalated the issue to Marcus. Marcus agreed to contact the supplier before close of business.,Marcus,before close of business,contact the supplier,"{
+  ""person"": ""Marcus"",
+  ""date"": ""close of business"",
+  ""action"": ""contact the supplier"",
+  ""confidence"": 0.9,
+  ""rationale"": ""Marcus is the person directly responsible for the action, and 'close of business' is the most directly linked date to the action. The action is clearly stated as 'contact the supplier'.""
+}","{""person"": ""Marcus"", ""date"": ""close of business"", ""action"": ""contact the supplier"", ""confidence"": 0.9, ""rationale"": ""Marcus is the person directly responsible for the action, and 'close of business' is the most directly linked date to the action. The action is clearly stated as 'contact the supplier'.""}",True,Marcus,close of business,contact the supplier
+Rebecca hosted the review meeting with James and Daniel. Daniel will provide the final recommendation next week.,Daniel,next week,provide the final recommendation,"{
+  ""person"": ""Daniel"",
+  ""date"": ""next week"",
+  ""action"": ""provide the final recommendation"",
+  ""confidence"": 0.9,
+  ""rationale"": ""Daniel is the one providing the final recommendation, making him the most directly responsible person. The date 'next week' is directly linked to the action as it specifies when the recommendation will be provided.""
+}","{""person"": ""Daniel"", ""date"": ""next week"", ""action"": ""provide the final recommendation"", ""confidence"": 0.9, ""rationale"": ""Daniel is the one providing the final recommendation, making him the most directly responsible person. The date 'next week' is directly linked to the action as it specifies when the recommendation will be provided.""}",True,Daniel,next week,provide the final recommendation
+Sarah will review the proposal tomorrow. James will submit the final version on Friday.,James,Friday,submit the final version,"{
+  ""person"": ""Sarah"",
+  ""date"": ""tomorrow"",
+  ""action"": ""review the proposal"",
+  ""confidence"": 0.9,
+  ""rationale"": ""The text explicitly mentions Sarah's action and tomorrow as the date. The confidence is 0.9 because the text does not provide any information that contradicts this interpretation.""
+}","{""person"": ""Sarah"", ""date"": ""tomorrow"", ""action"": ""review the proposal"", ""confidence"": 0.9, ""rationale"": ""The text explicitly mentions Sarah's action and tomorrow as the date. The confidence is 0.9 because the text does not provide any information that contradicts this interpretation.""}",True,Sarah,tomorrow,review the proposal

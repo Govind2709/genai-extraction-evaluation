@@ -1,0 +1,10 @@
+Metric,Value
+Valid JSON rate,100%
+Schema valid rate,100%
+Missing-value issues,1
+Person accuracy (exact / lenient),74% / 78%
+Date accuracy (exact / lenient),59% / 95%
+Action accuracy (exact / lenient),66% / 81%
+Exact-triple accuracy,32%
+Lenient-triple accuracy,72%
+Mean weighted score,83%
